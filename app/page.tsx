@@ -20,9 +20,7 @@ export default function Home() {
               </div>
             </div>
             <nav className="flex items-center gap-3 text-sm font-semibold text-gray-700 dark:text-gray-200">
-              <Link className="rounded-full px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800" href="#pokedex">
-                Explore
-              </Link>
+            
               <a
                 href="https://pokeapi.co/"
                 className="rounded-full bg-gray-900 px-4 py-2 text-white shadow hover:bg-gray-800 dark:bg-white dark:text-gray-900"
@@ -46,11 +44,7 @@ export default function Home() {
             <p className="max-w-2xl text-sm text-gray-600 dark:text-gray-300">
               Browse every Pokemon with rich visuals, instant search, and elegant stats. Optimized for mobile and desktop with type-based theming.
             </p>
-            <div className="flex flex-wrap gap-3 text-sm font-semibold text-gray-700 dark:text-gray-200">
-              <span className="rounded-full bg-white/80 px-3 py-1 shadow-sm backdrop-blur dark:bg-gray-800/80">Live Search</span>
-              <span className="rounded-full bg-white/80 px-3 py-1 shadow-sm backdrop-blur dark:bg-gray-800/80">Infinite Scroll</span>
-              <span className="rounded-full bg-white/80 px-3 py-1 shadow-sm backdrop-blur dark:bg-gray-800/80">Type Colors</span>
-            </div>
+          
             <div className="flex flex-wrap gap-3">
               <Link
                 href="#pokedex"
@@ -120,9 +114,7 @@ export default function Home() {
             <h2 className="text-2xl font-bold text-gray-900 dark:text-white">All Pokemon</h2>
             <p className="text-sm text-gray-600 dark:text-gray-400">Search, filter, and explore the full list.</p>
           </div>
-          <div className="flex items-center gap-2 rounded-full bg-white/80 px-3 py-2 text-xs font-semibold uppercase tracking-wide text-gray-600 shadow-sm backdrop-blur dark:bg-gray-800/80 dark:text-gray-300">
-            Live data • Infinite scroll • Type-aware cards
-          </div>
+          
         </div>
         <PokemonList />
       </div>

@@ -168,9 +168,7 @@ export default function PokemonPage() {
                           </span>
                         ))}
                     </div>
-                    <button className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-black/20 text-sm text-white/90 backdrop-blur transition hover:bg-black/30">
-                      ♥
-                    </button>
+                  
                   </div>
                 </div>
 

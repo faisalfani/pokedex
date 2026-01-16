@@ -38,7 +38,6 @@ export default function PokemonDetailSkeleton() {
 
             <div className="relative grid gap-8 sm:grid-cols-[minmax(0,1.1fr)_minmax(0,1.1fr)] lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1.1fr)]">
               <div className="relative flex items-center justify-center">
-                <Skeleton className="absolute -left-6 top-6 hidden h-6 w-20 rounded sm:block" />
                 <Skeleton className="relative h-56 w-56 rounded-full sm:h-72 sm:w-72" />
               </div>
 
@@ -54,7 +53,6 @@ export default function PokemonDetailSkeleton() {
                         <Skeleton className="h-6 w-16 rounded-full" />
                         <Skeleton className="h-6 w-14 rounded-full" />
                       </div>
-                      <Skeleton className="h-9 w-9 rounded-full" />
                     </div>
                   </div>
 
